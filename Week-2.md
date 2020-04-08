@@ -1,1 +1,0 @@
-Our group had its second meeting. This meeting consisted on choosing another idea about the project. The idea was about an existing company called Druri Shqip. We consulted it again with the professor and he said it was okay. So that was our final idea about the focus of the project.
