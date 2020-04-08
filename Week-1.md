@@ -1,1 +1,0 @@
-Our group had its first meeting. It consisted on deciding the name of group and proposing different ideas. From these ideas we choose Kristiana's proposal for dry cleaning businesses. After we consulted it with our professor, turned out that our idea was not the best for that kind of project. So in the end we had to choose another idea that matched the professor's requests.
