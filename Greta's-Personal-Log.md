@@ -1,8 +1,11 @@
 ## WEEK 4 (13 April 2020)
+We had our fourth group meeting and decided to make a desktop application as client required.
+I continued researches on how to use JavaFX and MySQL for our program.
+I made some sketches for some pages of our program.
 
 ## WEEK 3  (8 April 2020) 
 I made some researches and watched some tutorials about  HTML/ CSS/ JavaScript/ Xampp/ PHP so we can decide what to use for our system.
-I also watched some tutorials about JavaFx in case we decided to make a desktop application.
+I also watched some tutorials about JavaFX and MySQL in case we decided to make a desktop application.
 Looked and thought of some ideas related to the design of our program.
 
 ## WEEK 2 (3 April 2020)
