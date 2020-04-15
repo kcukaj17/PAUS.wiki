@@ -1,5 +1,8 @@
 Pavlina's Personal Log
 
+WEEK 4: On our 4th meeting we decided to make a desktop app based on the needs of the client. 
+
+WEEK 3: We as a group did some research and viewed tutorials about some programming languages that can help us with our work till the end of the project. Also we got more information about the company's nature, work and goals.
 
 WEEK 2: Our group had its second meeting. This meeting consisted on choosing another idea about the project. The idea was about an existing company called Druri Shqip. We consulted it again with the professor and he said it was okay. So that was our final idea about the focus of the project. Also our team leader shared the roles for each one of us, where I was chosen as the tester.
 
