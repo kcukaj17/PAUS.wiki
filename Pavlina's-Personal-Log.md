@@ -1,9 +1,9 @@
 Pavlina's Personal Log
 
-WEEK 4: On our 4th meeting we decided to make a desktop app based on the needs of the client. 
+WEEK 4(13.04.2020): On our 4th meeting we decided to make a desktop app based on the needs of the client using MySQL and JavaFX. 
 
-WEEK 3: We as a group did some research and viewed tutorials about some programming languages that can help us with our work till the end of the project. Also we got more information about the company's nature, work and goals.
+WEEK 3(08.04.2020): We as a group did some research and viewed tutorials about some programming languages that can help us with our work till the end of the project. Also we got more information about the company's nature, work and goals.
 
-WEEK 2: Our group had its second meeting. This meeting consisted on choosing another idea about the project. The idea was about an existing company called Druri Shqip. We consulted it again with the professor and he said it was okay. So that was our final idea about the focus of the project. Also our team leader shared the roles for each one of us, where I was chosen as the tester.
+WEEK 2(03.04.2020): Our group had its second meeting. This meeting consisted on choosing another idea about the project. The idea was about an existing company called Druri Shqip. We consulted it again with the professor and he said it was okay. So that was our final idea about the focus of the project. Also our team leader shared the roles for each one of us, where I was chosen as the tester.
 
-WEEK 1: Our group had its first meeting. It consisted on deciding the name of group and proposing different ideas. From these ideas we choose Kristiana's proposal for dry cleaning businesses. After we consulted it with our professor, turned out that our idea was not the best for that kind of project. So in the end we had to choose another idea that matched the professor's requests.
+WEEK 1(31.03.2020): Our group had its first meeting. It consisted on deciding the name of group and proposing different ideas. From these ideas we choose Kristiana's proposal for dry cleaning businesses. After we consulted it with our professor, turned out that our idea was not the best for that kind of project. So in the end we had to choose another idea that matched the professor's requests.
