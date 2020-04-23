@@ -1,6 +1,6 @@
 Erjona's Personal Log
 
-Week 5
+Week 5 April 20,2020
 
 This week while in the meeting with the group members we separate the requirements specification document into section and each member should work in that. During the week I personally worked on performance and manageability/ maintainability requirements part.
 
