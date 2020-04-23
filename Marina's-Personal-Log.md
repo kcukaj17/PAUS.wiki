@@ -1,3 +1,7 @@
+# week 5
+Dt 20.4.2020
+After the group meeting we divided work for the requirement specification document.
+I completed  my part also discussed with the girls about it and about their parts .
 # week 4
 Dt. 13.4.2020
 In the group meeting we decided what platform would be better based on what client also wants.
