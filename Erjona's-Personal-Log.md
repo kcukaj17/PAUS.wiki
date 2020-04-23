@@ -1,5 +1,9 @@
 Erjona's Personal Log
 
+Week 5
+
+This week while in the meeting with the group members we separate the requirements specification document into section and each member should work in that. During the week I personally worked on performance and manageability/ maintainability requirements part.
+
 Week 4  April 13,2020
 
 We had a meeting and we finally decided about the platform we should work. A desktop application was the client request and now on I will research about MySQL and JavaFX  technologies as the main ones for building the software.
