@@ -1,5 +1,9 @@
 Erjona's Personal Log
 
+Week 6  April 25,2020
+
+In the meeting we discussed about adding one more potential user, me and Pavlina gave the idea to add one architect user to give the project different options of the sketches where the admin and team leader can choose from. Also I was thinking to add another functionality, a to-do list which we discussed. This week we kept completing the requirements document, I worked on Organisational Requirements.
+
 Week 5 April 18,2020
 
 This week while in the meeting with the group members we separate the requirements specification document into section and each member should work in that. During the week I personally worked on performance and manageability/ maintainability requirements part.
