@@ -10,7 +10,7 @@ I finished the part of the requirements that I was assigned to do for the requir
 
 ## WEEK 4 (13 April 2020)
 We had our fourth group meeting and decided to make a desktop application as client required.
-I continued researches on how to use Java Swing GUI and MySQL for our program.
+I continued researches on how to use Java Swing GUI and MySQL for our program.Took some information on Java containers as well. 
 I made some sketches for some pages of our program.
 
 ## WEEK 3  (8 April 2020) 
