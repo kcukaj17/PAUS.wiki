@@ -1,3 +1,5 @@
+## WEEK 5 ( 
+
 ## WEEK 4 (13 April 2020)
 We had our fourth group meeting and decided to make a desktop application as client required.
 I continued researches on how to use JavaFX and MySQL for our program.
