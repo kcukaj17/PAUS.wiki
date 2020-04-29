@@ -1,4 +1,6 @@
-## WEEK 5 ( 
+## WEEK 6 (25 April 2020)
+
+## WEEK 5 (18 April 2020)
 
 ## WEEK 4 (13 April 2020)
 We had our fourth group meeting and decided to make a desktop application as client required.
