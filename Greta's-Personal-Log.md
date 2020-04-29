@@ -1,6 +1,12 @@
 ## WEEK 6 (25 April 2020)
+We discussed about adding more users and I gave the idea to add an administrator or a supplier's manager. We also decided to add  one other user as well beside the administrator.
+I took care of the new sketches considering that we now have 2 more users for our application.
+I updated the part of the requirements that I was assigned to do for the requirement specification document with the changes made. 
 
 ## WEEK 5 (18 April 2020)
+Discussed about how the application would be.
+I took care of the final sketches considering all the ideas given and the discussion we made. 
+I finished the part of the requirements that I was assigned to do for the requirement specification document
 
 ## WEEK 4 (13 April 2020)
 We had our fourth group meeting and decided to make a desktop application as client required.
