@@ -1,4 +1,5 @@
 **# Week 6**
+
 ·         Discussed what are the potential users we can add in the program. 
 
 ·         New users will be added to the applications
@@ -8,6 +9,7 @@
 ·         Final and updated sketches view was decided
 
 **# Week 5**
+
 ·         Decided on some changes in the sketches.
 
 ·         Discussed  about the most efficient way to make the connection between our three main
@@ -19,6 +21,7 @@ between each other
 ·        Everyone was assigned a part of the requirement documents
 
 **# Week 4**
+
 ·         After the interview decided on what to include in out project
 
 ·         Everyone came up with their own sketches an ideas
