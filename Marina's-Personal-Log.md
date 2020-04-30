@@ -1,5 +1,10 @@
+# week 6
+### Dt 25.04.2020
+We discussed potential users that we could add
+I suggested to add an administrator/ supplier’s manager that will make orders and can view and choose between different suppliers.
+We also discussed where the case scenarios and each one took a certain user where they could write about the scenarios of that user
 # week 5
-Dt 20.4.2020
+### Dt 20.4.2020
 After the group meeting we divided work for the requirement specification document.
 I completed  my part also discussed with the girls about it and about their parts .
 # week 4
@@ -7,14 +12,14 @@ Dt. 13.4.2020
 In the group meeting we decided what platform would be better based on what client also wants.
 
 # week 3
-Dt.8.4.2020
+### Dt.8.4.2020
 I did a research through a detailed interview with the owner of the company.
 Took notes and did a small description about everything .
 Explained the group everything about the project so we could decide together as what could we do.
 Took notes after the discussion for some questions we came up so we could ask the client again. 
 # week 2
-Dt.3.4.2020
+### Dt.3.4.2020
 after the discussions from the first week we decided to work on a program for a construction company . "Druri-shqip shpk " is the construction company that we choose. the research on what this business need is easy as my father owns it , so i asked about everything the company needs in this program . i wrote everything down and gave it to the team and we discussed how we should build this program .
 # week 1
-Dt.31.3.2020
+### Dt.31.3.2020
 In the first meeting we discussed about the topics. The topics were about different business in Albania. I researched about what kinds of problems they have and what programs they may need.
