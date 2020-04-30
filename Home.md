@@ -26,6 +26,7 @@ between each other
 ·         We decided on the final design and functions that would best suit our program 
 
 ·         Decide on technologies that e will use which is JavaFX/MySQL
+
 **# Week 3**
 
 ·         Researched, through an interview with the owner of the company what was needed for this project.
