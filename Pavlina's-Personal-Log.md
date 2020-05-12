@@ -1,4 +1,4 @@
-Pavlina's Personal Log
+
 WEEK 5 (18.04.2020): After this meeting we decided on the requirements to work on. Each of us did her job and also discussed with the others for everything that should be changed or add.
 
 WEEK 4(13.04.2020): On our 4th meeting we decided to make a desktop app based on the needs of the client using MySQL and JavaFX. 
