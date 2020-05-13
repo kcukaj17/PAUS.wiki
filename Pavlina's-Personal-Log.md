@@ -1,4 +1,6 @@
 
+WEEK 6 (25.04.2020): We discussed about adding more users, Erjona and I gave the idea to add one architect user to give the project different options of the sketches where the admin and team leader can choose from. We also discussed where the case scenarios and each one took a certain user to write about. 
+
 WEEK 5 (18.04.2020): After this meeting we decided on the requirements to work on. Each of us did her job and also discussed with the others for everything that should be changed or add.
 
 WEEK 4(13.04.2020): On our 4th meeting we decided to make a desktop app based on the needs of the client using MySQL and JavaFX. 
