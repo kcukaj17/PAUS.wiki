@@ -1,3 +1,5 @@
+WEEK 8 : So this week Erjona and I worked on the activity diagrams. For that task we used draw.io. Our job consisted on creating some flowcharts.
+
 WEEK 7 (01.05.2020):We discussed on what our other assignments should be. Each of us has to work on the diagrams related to use cases and after we decided to revise them together.
 
 WEEK 6 (25.04.2020): We discussed about adding more users, Erjona and I gave the idea to add one architect user to give the project different options of the sketches where the admin and team leader can choose from. We also discussed where the case scenarios and each one took a certain user to write about. 
