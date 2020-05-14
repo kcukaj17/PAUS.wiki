@@ -1,3 +1,6 @@
+# week 8
+### Dt 08.05.2020
+this week we had to work with UML diagrams . We did activity diagrams , also worked on some other diagrams.
 # week 7
 ### Dt 01.05.2020
 we discussed about economist should or should not do the clock in of the workers.
