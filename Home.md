@@ -1,6 +1,7 @@
 **# Week 8**
 
 ·          We divided the work for the different behavioral and interaction diagram diagrams.
+
 ·         We started working on the behavioral diagrams and the interaction diagrams.
 
 
