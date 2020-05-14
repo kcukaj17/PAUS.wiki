@@ -1,11 +1,11 @@
-**# Week 8**
+**# Week 8** (MAY 8,2020)
 
 ·          We divided the work for the different behavioral and interaction diagram diagrams.
 
 ·         We started working on the behavioral diagrams and the interaction diagrams.
 
 
-**# Week 7**
+**# Week 7**(MAY 1,2020)
 
 ·          Discussed  the change in one of the functionalities of the economist, that was marking down in the system of days worked. 
 
@@ -16,7 +16,7 @@
 ·         There was a final decision for the diagrams after gathering one more time and
 revising
 
-**# Week 6**
+**# Week 6** (APRIL 25,2020)
 
 ·         Discussed what are the potential users we can add in the program. 
 
@@ -26,7 +26,7 @@ revising
 
 ·         Final and updated sketches view was decided
 
-**# Week 5**
+**# Week 5** (APRIL 18,2020)
 
 ·         Decided on some changes in the sketches.
 
@@ -38,7 +38,7 @@ between each other
 
 ·        Everyone was assigned a part of the requirement documents
 
-**# Week 4**
+**# Week 4** (APRIL 13,2020)
 
 ·         After the interview decided on what to include in out project
 
@@ -48,7 +48,7 @@ between each other
 
 ·         Decide on technologies that e will use which is JavaFX/MySQL
 
-**# Week 3**
+**# Week 3** (APRIL 8, 2020)
 
 ·         Researched, through an interview with the owner of the company what was needed for this project.
 
@@ -59,7 +59,7 @@ between each other
 ·         Determined all characteristics of the users of the system.
 
 
-**# Week 2**
+**# Week 2** (APRIL 3, 2020)
 
 ·         Decided the final group topic.
 
@@ -72,7 +72,7 @@ between each other
 ·         Finished setting up GitHub accounts and the project.
 
 
-**# Week 1**
+**# Week 1** (MAY 31,2020)
 
 ·         We held our first group meeting via Google Meet.
 
