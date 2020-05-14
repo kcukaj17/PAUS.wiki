@@ -1,3 +1,20 @@
+**# Week 8**
+
+·          We divided the work for the different behavioral and interaction diagram diagrams.
+·         We started working on the behavioral diagrams and the interaction diagrams.
+
+
+**# Week 7**
+
+·          Discussed  the change in one of the functionalities of the economist, that was marking down in the system of days worked. 
+
+·         After the discussion we decided to keep the economist functionalities as it is
+
+·         The job for the document and the diagrams was divided for every team member
+
+·         There was a final decision for the diagrams after gathering one more time and
+revising
+
 **# Week 6**
 
 ·         Discussed what are the potential users we can add in the program. 
