@@ -1,6 +1,11 @@
 Erjona's Personal Log
 
+Week 8 
+
+In this week as planed we should focus on Diagrams, based on the lecture UML 1, me and Pavlina worked on Activity Diagrams. And to complete that we used draw.io.
+
 Week 7  May 8, 2020
+
 We had a meeting and with every member approval we decide to divide the work and to start with the diagrams, in this week my work consist on taking care of team leader window, diagrams
 
 Week 6  April 25,2020
