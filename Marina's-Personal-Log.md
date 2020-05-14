@@ -1,3 +1,8 @@
+# week 7
+### Dt 01.05.2020
+we discussed about economist should or should not do the clock in of the workers.
+Did the use cases for every user.  
+
 # week 6
 ### Dt 25.04.2020
 We discussed potential users that we could add
