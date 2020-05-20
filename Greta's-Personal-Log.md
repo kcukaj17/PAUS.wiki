@@ -1,4 +1,4 @@
-## WEEK 8 (
+## WEEK 8 (8 May 2020)
 
 ## WEEK 7 (1 May 2020)
 
