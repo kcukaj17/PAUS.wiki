@@ -1,3 +1,7 @@
+## WEEK 8 (
+
+## WEEK 7 (1 May 2020)
+
 ## WEEK 6 (25 April 2020)
 We discussed about adding more users and I gave the idea to add an administrator or a supplier's manager. We also decided to add  one other user as well beside the administrator.
 I took care of the new sketches considering that we now have 2 more users for our application.
