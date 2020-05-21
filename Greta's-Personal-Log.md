@@ -1,4 +1,5 @@
 ## WEEK 9 (15 May 2020)
+I worked on final used cases and also I worked on state chart diagrams.
 
 ## WEEK 8 (8 May 2020)
 I worked on activity diagrams and state chart diagrams.
