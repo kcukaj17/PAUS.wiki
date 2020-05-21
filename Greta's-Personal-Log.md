@@ -1,8 +1,11 @@
+## WEEK 9 (15 May 2020)
+
 ## WEEK 8 (8 May 2020)
-Worked on activity diagrams and state chart diagrams.
+I worked on activity diagrams and state chart diagrams.
 
 ## WEEK 7 (1 May 2020)
-We discussed about the economist window.
+We discussed about the economist window mostly. 
+Each of us should work on one of diagrams and I took care of the economist window diagrams.
 
 ## WEEK 6 (25 April 2020)
 We discussed about adding more users and I gave the idea to add an administrator or a supplier's manager. We also decided to add  one other user as well beside the administrator.
