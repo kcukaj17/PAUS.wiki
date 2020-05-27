@@ -1,4 +1,6 @@
-WEEK 8 : So this week Erjona and I worked on the activity diagrams. For that task we used draw.io. Our job consisted on creating some flowcharts.
+WEEK 9 (15.05.2020) : This week Erjona and I worked on Sequence Diagrams.
+
+WEEK 8 (08.05.2020) : So this week Erjona and I worked on the activity diagrams. For that task we used draw.io. Our job consisted on creating some flowcharts.
 
 WEEK 7 (01.05.2020):We discussed on what our other assignments should be. Each of us has to work on the diagrams related to use cases and after we decided to revise them together.
 
