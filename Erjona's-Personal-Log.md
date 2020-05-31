@@ -1,5 +1,14 @@
 Erjona's Personal Log
 
+Week 10 May 22,2020
+
+This week I have worked with Pavlina only in the Sequence Diagrams.
+
+Week 9 May 15, 2020
+
+This week me and Pavlina had to build all the diagrams, we have worked on, using draw.io and also keep working on diagrams that we are responsible for; activity diagrams and sequence diagrams.
+ 
+
 Week 8 May 8,2020
 
 In this week as planed we should focus on Diagrams, based on the lecture UML 1, me and Pavlina worked on Activity Diagrams. And to complete that we used draw.io.
