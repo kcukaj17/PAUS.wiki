@@ -1,3 +1,13 @@
+**# Week 10** (MAY 22,2020)
+·          We tried to finish the diagrams, if there was any thing undone
+·          We worked on the requirement specification document
+
+
+**# Week 9** (MAY 15,2020)
+·          Everyone worked on the diagrams assigned.
+·          We shared the diagrams we have been working on for any improvement or any change needed.
+
+
 **# Week 8** (MAY 8,2020)
 
 ·          We divided the work for the different behavioral and interaction diagram diagrams.
