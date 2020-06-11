@@ -1,12 +1,16 @@
 # Week 10 *May 22, 2020*
 -Finished a part of the collaboration diagram 
+
 -Worked on the DFD diagrams 
+
 -Finished the requirement specification document
 
 
 # Week 9 *May 15, 2020*
 -Worked on my assigned diagrams
+
 -Discussed with the group for any problems
+
 -Worked on the addition and changes of the requirement specification document
 
 
