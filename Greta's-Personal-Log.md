@@ -1,9 +1,12 @@
 ## WEEK 12 (5 June 2020)
+I will take care of class diagrams and at the end, with deployment. 
 
 ## WEEK 11 (29 May 2020)
+Finished the final state chart diagrams and helped Marina with ER diagrams.
 
 ## WEEK 10 (22 May 2020)
-
+Made some final sketches of the activity diagrams and state chart diagrams as they needed improvements.
+ 
 ## WEEK 9 (15 May 2020)
 I worked on final used cases and also I worked on state chart diagrams.
 
