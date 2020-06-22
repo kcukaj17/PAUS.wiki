@@ -1,3 +1,9 @@
+## WEEK 12 (5 June 2020)
+
+## WEEK 11 (29 May 2020)
+
+## WEEK 10 (22 May 2020)
+
 ## WEEK 9 (15 May 2020)
 I worked on final used cases and also I worked on state chart diagrams.
 
