@@ -1,3 +1,7 @@
+# Week 11 *June 05, 2020*
+- Started working on the object diagrams
+
+- Worked on the deployment diagrams as well
 # Week 10 *May 22, 2020*
 -Finished a part of the collaboration diagram 
 
