@@ -1,3 +1,16 @@
+# WEEK 12 
+### Dt 5.06.2020
+Helped Greta with class diagram and also did component diagram
+
+# WEEK 11 
+### Dt 29.05.2020
+Finished the last improvement of state chart and did the ERD diagrams
+# WEEK 10 
+### Dt 22.05.2020
+Improved state chart diagrams as they needed some changes.
+# WEEK 9 
+### Dt 15.05.2020
+ I worked on state chart diagrams with Greta.
 # week 8
 ### Dt 08.05.2020
 this week we had to work with UML diagrams . We did activity diagrams , also worked on some other diagrams.
@@ -5,7 +18,6 @@ this week we had to work with UML diagrams . We did activity diagrams , also wor
 ### Dt 01.05.2020
 we discussed about economist should or should not do the clock in of the workers.
 Did the use cases for every user.  
-
 # week 6
 ### Dt 25.04.2020
 We discussed potential users that we could add
