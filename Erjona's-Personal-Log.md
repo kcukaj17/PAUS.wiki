@@ -1,5 +1,8 @@
 Erjona's Personal Log
 
+Week 11 June 5, 2020
+I worked on component diagrams together with Pavlina.
+
 Week 10 May 22,2020
 
 This week I have worked with Pavlina only in the Sequence Diagrams.
