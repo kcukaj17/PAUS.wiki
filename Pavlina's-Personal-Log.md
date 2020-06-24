@@ -1,4 +1,4 @@
-
+Week 11 (05.06.2020) : This week we worked on component diagrams.
 Week 10 (22.05.2020) :This week I have worked with Erjona only in the Sequence Diagrams.
 
 Week 9  (15.05.2020): This week me and Erjona had to build all the diagrams, we have worked on, using draw.io and also keep working on diagrams that we are responsible for; activity diagrams and sequence diagrams.
